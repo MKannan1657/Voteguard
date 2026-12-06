@@ -1,5 +1,8 @@
 # VoteGuard — Online Voting System (v2, full-stack)
 
+Live Demo:  https://voteguard-n7rh.onrender.com
+A web-based online voting platform designed to make the voting process simple, secure, and transparent.
+
 Upgrade of the localStorage demo into a real client/server application. **Zero npm dependencies** (Node 18+).
 
 ## Quick start
