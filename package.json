@@ -1,0 +1,13 @@
+{
+  "name": "voteguard-online-voting-system",
+  "version": "2.0.0",
+  "description": "VoteGuard - full-stack online voting system with accounts, secret ballots, a tamper-evident ledger, live results and an admin portal.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
